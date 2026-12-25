@@ -13,7 +13,7 @@ import {
   botGroupQuotedReplyDraft,
   botGroupSingleRecipient,
   formatBotGroupAudience
-} from '../../../../shared/bots/bot-group-mentions'
+} from '../../../../shared/bots/groups/bot-group-mentions'
 import { useNativeChatReplyTarget } from '../native-chat/composer/reply/native-chat-reply-target'
 import type { NativeChatComposerRoom } from '../native-chat/composer/native-chat-composer-types'
 import type { NativeChatComposerNotice } from '../native-chat/composer/controls/native-chat-composer-notice'
@@ -22,7 +22,7 @@ import { useNativeChatHostOutageNotice } from '../native-chat/host-access/use-na
 import { subscribeToNativeChatComposerDraft } from '../native-chat/drafts/native-chat-composer-draft-store'
 import { readNativeChatDraftCache } from '../native-chat/drafts/native-chat-draft-views'
 import { BotAvatar } from './avatars/BotAvatar'
-import { BotGroupReplyPicker } from './BotGroupReplyPicker'
+import { BotGroupReplyPicker } from './groups/BotGroupReplyPicker'
 
 /** The group composer's room: `@` lists members, and who would answer the current draft. */
 export function useBotGroupComposerRoom(
